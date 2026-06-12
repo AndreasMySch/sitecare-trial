@@ -115,5 +115,9 @@ function custom_rss_function() {
 
 
 
-// Set the feed cache transient lifetime to 1 hour. this replaces the turn_off_feed_caching() method above
+function return_3600() {
+    return 3600;
+}
+
+// Set the feed cache transient lifetime to 1 hour.
 add_filter( 'wp_feed_cache_transient_lifetime' , 'return_3600' );
